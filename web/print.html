@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR 인쇄 · 인생케어 출석부</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="app-header no-print">
+    <a class="brand" href="admin.html">인생케어 출석부</a><span class="spacer"></span>
+    <button class="btn small primary" id="btn-print" style="border-color:#fff">인쇄하기</button>
+  </header>
+  <main class="container">
+    <div class="card no-print" id="print-help">
+      <b>용지 1장당 QR 1개</b>로 인쇄됩니다. 인쇄 설정에서 <b>용지: A4 · 방향: 세로 · 배율: 100%(기본)</b>,
+      '머리글/바닥글'은 끄는 것을 권장합니다. <span id="count"></span>
+    </div>
+    <div id="pages"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script type="module" src="assets/js/print.js"></script>
+</body>
+</html>
